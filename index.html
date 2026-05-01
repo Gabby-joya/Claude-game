@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blade Duel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="gameWrap">
+
+    <!-- MENU -->
+    <div id="menu">
+      <h1>⚔ BLADE DUEL</h1>
+      <p class="subtitle">Choose your battle mode</p>
+      <button class="menu-btn" onclick="startGame('vs')">⚔ VS Computer</button>
+      <button class="menu-btn" onclick="startGame('2p')">👥 2 Player Mode</button>
+      <div class="menu-controls">
+        <strong>Player 1:</strong> A/D move · W jump · S attack<br />
+        <strong>Player 2 / VS CPU:</strong> ←/→ move · ↑ jump · ↓ attack · Space attack
+      </div>
+    </div>
+
+    <!-- GAME AREA -->
+    <div id="gameArea">
+      <div id="hud">
+        <div class="fighter-hud" id="hud-p1">
+          <div class="fighter-name" id="p1name">PLAYER 1</div>
+          <div class="hp-bar-bg">
+            <div class="hp-bar" id="p1hp"></div>
+          </div>
+          <div class="hp-text" id="p1hptext">100 / 100</div>
+        </div>
+        <span id="vs-label">VS</span>
+        <div class="fighter-hud right" id="hud-p2">
+          <div class="fighter-name" id="p2name">PLAYER 2</div>
+          <div class="hp-bar-bg">
+            <div class="hp-bar blue" id="p2hp"></div>
+          </div>
+          <div class="hp-text right" id="p2hptext">100 / 100</div>
+        </div>
+      </div>
+
+      <div id="msg"></div>
+      <canvas id="canvas" width="640" height="360"></canvas>
+      <div id="controls-hint"></div>
+      <button id="backBtn" onclick="backToMenu()">← Back to Menu</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
